@@ -989,7 +989,8 @@
     ],
     "pods": [
       13,
-      32
+      32,
+      51
     ],
     "dateType": "released"
   },
@@ -3057,7 +3058,8 @@
       "demystifying-generative-art"
     ],
     "pods": [
-      13
+      13,
+      51
     ],
     "dateType": ""
   },
@@ -3222,7 +3224,8 @@
     ],
     "pods": [
       13,
-      14
+      14,
+      51
     ],
     "dateType": "released"
   },
@@ -3330,9 +3333,15 @@
   },
   "ascribe-conceptualizes-proto-nfts": {
     "body": [
-      "<a href=\"https://www.lerandom.art/subjects/ascribe\">Ascribe</a> conceptualized the concept of owning <a href=\"https://www.lerandom.art/subjects/digital-art\">digital art</a> on a <a href=\"https://www.lerandom.art/subjects/blockchain\">blockchain</a> “like you own bitcoin” throughout 2013, finally launching publicly at the end of 2014. The concept for ascribe emerged from a conversation about art and blockchain between co-founders, sparked by the question, “What if you could own digital art the way you can own <a href=\"https://www.lerandom.art/subjects/bitcoin\">Bitcoin</a>?” This idea combined art, technology and finance, leading to a collaboration with digital artist <a href=\"https://www.lerandom.art/subjects/jonathan-monaghan\">Jonathan Monaghan</a> and the enlistment of <a href=\"https://www.lerandom.art/subjects/bruce-pon\">Bruce Pon</a>, who had a background in building banks. The team, initially calling the project “Keidom,” developed a prototype by late summer 2013, with <a href=\"https://www.lerandom.art/subjects/yanislav-malahov\">Yanislav Malahov</a> contracted for its creation. This early work led to one of the first recorded proto-NFT transactions for a piece of digital art by Monaghan on November 18, 2013. With help from artist <a href=\"https://www.lerandom.art/subjects/harm-van-den-dorpel\">Harm van den Dorpel</a> and others, ascribe would rename itself and launch publicly roughly a year after this transcation."
+      "“What if you could own digital art the way you can own <a href=\"https://www.lerandom.art/subjects/bitcoin\">Bitcoin</a>?” —Trent McConaghy, “<a href=\"https://medium.com/@trentmc0/ascribe-for-nft-archaeologists-17ca5481d206\">ascribe for NFT Archaeologists</a>” (2021)",
+      "<a href=\"https://www.lerandom.art/subjects/ascribe\">Ascribe</a> conceptualized the concept of owning <a href=\"https://www.lerandom.art/subjects/digital-art\">digital art</a> on a <a href=\"https://www.lerandom.art/subjects/blockchain\">blockchain</a>, like owning bitcoin, throughout 2013, finally launching publicly at the end of 2014. The concept for ascribe emerged from a conversation about art ownership on the blockchain between co-founders Masha McConaghy and Trent McConaghy.",
+      "This idea combined art, technology and finance, leading to a collaboration with digital artist <a href=\"https://www.lerandom.art/subjects/jonathan-monaghan\">Jonathan Monaghan</a> and the enlistment of <a href=\"https://www.lerandom.art/subjects/bruce-pon\">Bruce Pon</a>, who had a background in building banks. The team, initially calling the project “Keidom,” developed a prototype by late summer 2013, with <a href=\"https://www.lerandom.art/subjects/yanislav-malahov\">Yanislav Malahov</a> contracted for its creation. This early work led to one of the first recorded proto-NFT transactions for a piece of digital art by Monaghan on November 18, 2013. With help from artist <a href=\"https://www.lerandom.art/subjects/harm-van-den-dorpel\">Harm van den Dorpel</a> and others, ascribe would rename itself and launch publicly roughly a year after this transaction."
     ],
     "cite": [
+      {
+        "url": "https://medium.com/@trentmc0/ascribe-for-nft-archaeologists-17ca5481d206",
+        "label": "medium.com"
+      },
       {
         "url": "https://www.theartnewspaper.com/2024/02/27/are-nfts-dead-not-at-art-dubai",
         "label": "theartnewspaper.com"
@@ -3462,7 +3471,8 @@
     ],
     "pods": [
       13,
-      27
+      27,
+      50
     ],
     "dateType": "released"
   },
@@ -4580,7 +4590,7 @@
     "body": [
       "<a href=\"https://www.lerandom.art/subjects/nfts\">NFTs</a> Enable Digital Ownership",
       "While previous explorations of the <a href=\"https://www.lerandom.art/subjects/blockchain\">blockchain</a> existed prior to Jennifer and <a href=\"https://www.lerandom.art/subjects/kevin-mccoy\">Kevin McCoy</a>’s <a href=\"https://www.lerandom.art/subjects/quantum\">Quantum</a>—many of them can be found previously on this Timeline—none presented a complete package of what NFTs would be than the McCoys. Quantum was also, critically, publicly explained and presented the following afternoon, after it was “minted” on May 2, 2014. This legendary presentation by Kevin McCoy and <a href=\"https://www.lerandom.art/subjects/anil-dash\">Anil Dash</a> at <a href=\"m/rhizome-begins.html\" data-moment=\"rhizome-begins\">Rhizome</a>’s <a href=\"https://www.lerandom.art/subjects/seven-on-seven\">Seven on Seven</a> Conference at the <a href=\"https://www.lerandom.art/subjects/new-museum\">New Museum</a> played a fundamental role in Quantum being more well known ten years later than work on ascribe. Quantum highlights the role of chance—fittingly—and communication in art history. What cannot be disputed is that the work played an important—if not truncated—role in priming the world for the concept of digital ownership and transfer. Another important point to highlight is that art and artists played a foundational role in the concept of digital ownership and NFTs. The idea was an artist’s and was publicly announced by an artist at a very well-respected <a href=\"https://www.lerandom.art/subjects/digital-art\">digital art</a> institution (<a href=\"https://www.lerandom.art/subjects/rhizome\">Rhizome</a>) and at a museum (New Museum).",
-      "The work stands as an important piece of <a href=\"https://www.lerandom.art/subjects/bitcoin\">Bitcoin</a> and <a href=\"https://www.lerandom.art/subjects/ethereum\">Ethereum</a> art history with its clear ties to Bitcoin (read below) and eventual mint on Ethereum for Christie’s in 2021.",
+      "The work stands as an important piece of <a href=\"https://www.lerandom.art/subjects/bitcoin\">Bitcoin</a> and <a href=\"https://www.lerandom.art/subjects/ethereum\">Ethereum</a> art history with its clear ties to Bitcoin (read below) and eventual mint on Ethereum for Sotheby’s in 2021.",
       "<a href=\"https://www.lerandom.art/editorial/kevin-mccoy-on-bridging-net-art-and-blockchain\" target=\"_blank\" rel=\"noopener\">Kevin McCoy spoke to this author, Peter Bauman, about what is the first concept of an NFT explained in public and publicly executed</a>:",
       "“<a href=\"https://www.lerandom.art/subjects/monegraph\">Monegraph</a> was doing something special, which was unique, and in many ways warrants a first, in the sense that it was explicitly about provenance and transferable ownership via blockchain records, via blockchain transactions, and that it wasn’t just a one-off system. It was an artist conceptualizing this thing, creating a mechanism for people to do that and showing examples of that.",
       "It was the whole package and that whole package hadn’t really been assembled until that time. So the conception of NFTs that swept the world in all the downstream Ethereum-based stuff from 2017 through the 2021 hype cycle was first in Monegraph. In that sense, it’s the first. I’m proud of that fact. I’m happy with that. It’s true that’s the correct history, I think.”",
@@ -7304,7 +7314,8 @@
     "pods": [
       13,
       27,
-      32
+      32,
+      50
     ],
     "dateType": "exhibited"
   },
@@ -14364,7 +14375,8 @@
     "pods": [
       13,
       2,
-      27
+      27,
+      50
     ],
     "dateType": "exhibited"
   },
@@ -15439,7 +15451,8 @@
     ],
     "pods": [
       13,
-      27
+      27,
+      50
     ],
     "dateType": "exhibited"
   },
@@ -17503,7 +17516,8 @@
     "echoes": [],
     "eds": [],
     "pods": [
-      13
+      13,
+      51
     ],
     "dateType": ""
   }
