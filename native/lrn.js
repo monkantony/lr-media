@@ -195,7 +195,7 @@ window.__lrnFeature = function(fz, slug){
   box.classList.toggle('lrn-picked', !!hit);
   return true;
 };
-var LRW_BUILD = "20261207132018";
+var LRW_BUILD = "20261214125416";
 var LRWB = (window.LRW_RAW || 'https://raw.githubusercontent.com/monkantony/lr-media/main/');
 /* ---------- self-healing cache: a moved build id refreshes the page once (raw path only; the CDN path reads a fresh pointer every load) ---------- */
 (function(){
@@ -886,6 +886,8 @@ try{
     for (var i = 0; i < PROG.length; i++) {
       if (PROG[i].slug !== slug) continue;
       if (PROG[i].src === src) return;
+      /* lr-window-baked-first: the same film already on screen only takes the new token; nothing visible changes */
+      if (cur === i && PROG[i].src && PROG[i].src.split('?')[0] === src.split('?')[0]) { PROG[i].src = src; continue; }
       PROG[i]._bak = { poster: PROG[i].poster, credit: PROG[i].credit };   /* restored if the film fails to load */
       PROG[i].src = src; if (poster) PROG[i].poster = poster; if (credit) PROG[i].credit = credit;
       if (cur === i) show(i, false);
@@ -907,6 +909,34 @@ try{
     show(0, false);
     try { dispatchEvent(new CustomEvent('lrw:window-changed')); } catch (e) {}
   };
+  /* lr-window-baked-first (14 Dec 2026, Peter: "no jumps in the first micro seconds whatsoever"): the server-rendered first
+     frame is the CMS's newest editorial. At start the programme lines up behind it and the first render repeats exactly what
+     is painted (film, poster, words, dot count), so a push that lags the Webflow publish (or lands before it) can no longer
+     cut the new film, flash last week's, or rewrite the "Now showing" line. (EIC fix, tightened by the Designer.) */
+  (function(){ try {
+    var bsrc = vid.getAttribute('src') || '', bs = bsrc.split('?')[0], bpo = vid.getAttribute('poster') || '';
+    var bl = document.getElementById('win-link'), bh = bl ? (bl.getAttribute('href') || '') : '';
+    var bslug = (bh.split('/editorial/')[1] || '').replace(/[\/?#].*$/, '');
+    if (!bslug) { var m = /\/window\/([a-z0-9-]+)\.mp4$/.exec(bs); bslug = m ? m[1] : ''; }
+    if (!PROG.length || !bslug) return;
+    var el = function(id){ return document.getElementById(id); };
+    var s = null;
+    for (var i = 0; i < PROG.length; i++) { if (PROG[i].slug === bslug) { s = PROG.splice(i, 1)[0]; break; } }
+    if (!s) {
+      s = { src: bsrc, poster: bpo, slug: bslug };
+      var dots = el('win-dots'), nd = dots ? dots.children.length : 0;
+      /* keep the painted count: the new piece, the old slot 1, and the last (Featured) slot, as monday.window_slot0 does */
+      while (nd && PROG.length + 1 > nd && PROG.length >= 2) PROG.splice(PROG.length - 2, 1);
+      if (dots && nd < PROG.length + 1) { var d = document.createElement('i'); dots.insertBefore(d, dots.firstChild); }
+    }
+    if (bsrc && (!s.src || s.src.split('?')[0] === bs)) s.src = bsrc;
+    if (bpo && (!s.poster || s.poster.split('?')[0] === bpo.split('?')[0])) s.poster = bpo;
+    if (el('win-artist')) s.artist = el('win-artist').innerHTML;
+    if (el('win-work')) s.work = el('win-work').textContent;
+    if (el('win-year')) s.year = el('win-year').textContent;
+    if (el('win-cred')) s.credit = el('win-cred').textContent;
+    PROG.unshift(s);
+  } catch (e) {} })();
   show(0, false);   /* render slot 1 (the latest); playBtn does not exist yet so no autoplay path */
   document.getElementById('win-next').addEventListener('click', function(){ show(cur+1); });
   document.getElementById('win-prev').addEventListener('click', function(){ show(cur-1); });
@@ -4450,7 +4480,7 @@ try{
      a row: ~8 s) and a just-pushed commit can answer 403 (the map failed). The map files are read from the commit that
      last CHANGED calmap/ (stamped by build.py): one URL across publishes, warm at the CDN and in the browser's cache.
      LRWB's copy is the fallback. */
-  var B = 'https://cdn.jsdelivr.net/gh/monkantony/lr-media@4562e206e6e6662eb0492bf37699c661ae7bd0b1/calmap/' || LRWB + 'calmap/', B2 = LRWB + 'calmap/', css = document.createElement('link');
+  var B = 'https://cdn.jsdelivr.net/gh/monkantony/lr-media@110a9d64b1c51c9afcd36b3bd8ba0f7d19003f45/calmap/' || LRWB + 'calmap/', B2 = LRWB + 'calmap/', css = document.createElement('link');
   css.rel = 'stylesheet'; css.href = B + 'lr-calmap.css'; document.head.appendChild(css);
   var st = document.createElement('style');   /* the zone head orders its parts (title 1, tools 3): the switch is a tool, on the right */
   st.textContent = '#lrw .zone-head.zh .lrcm-seg{order:3;flex:0 0 auto;margin:0;align-self:center}';
